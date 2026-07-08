@@ -1,24 +1,34 @@
 # iOS SDK Compliance Checker Skill
 
-A reusable Skill that checks whether an iOS project complies with the latest Apple SDK requirements and App Store review expectations.
+A lightweight AI coding assistant skill for checking whether an iOS project is ready for iOS 27 SDK / Xcode 27 requirements.
 
-## Features
+## What it checks
 
-- Check SDK compatibility
-- Detect deprecated APIs
-- Verify privacy manifest
-- Validate required Info.plist keys
-- Check project configuration
-- Generate compliance reports
-
-## Installation
-
-Coming soon.
+- UIScene lifecycle adoption
+- Launch Screen configuration
+- Liquid Glass compatibility risks
 
 ## Usage
 
-Coming soon.
+Copy `skills/ios-sdk-compliance-checker.md` into your AI coding assistant skill folder, or paste it directly into Codex / Cursor / Claude Code.
 
-## License
+Then run:
 
-MIT
+```text
+Use the iOS SDK Compliance Checker skill.
+
+Scan this iOS project for iOS 27 SDK / Xcode 27 compliance.
+
+Only analyze. Do not modify files.
+```
+
+## Output
+
+The skill returns:
+
+- Overall status
+- Blockers
+- Warnings
+- Risk areas
+- Files to inspect
+- Manual iOS 27 Simulator test checklist
